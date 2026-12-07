@@ -67,22 +67,22 @@ Il filetto `color-rule` (1,5:1) è decorativo: non può essere l'unico bordo di 
 
 ## 3. Tipografia
 
-Due famiglie, entrambe variabili e servite dal sito (niente Google Fonts esterni).
+Due famiglie, entrambe variabili, con licenza libera (SIL OFL) e servite dal sito (niente Google Fonts esterni).
 
-- **Fraunces**, peso 600, per titoli, righe-link, domande FAQ, numeri dei passi, promessa. Ha l'asse ottico (opsz 9–144): lasciare `font-optical-sizing: auto`, così i titoli grandi prendono i contrasti fini e quelli piccoli restano robusti.
-- **Inter**, 400 e 600, per tutto il resto. Numeri tabulari (`.num`) nei prezzi e negli orari.
-- Poppins e Caveat Brush sono **ritirati**. I file restano in `assets/fonts` solo per il blog nel vecchio stile.
+- **Besley**, peso 600, per titoli, righe-link, domande FAQ, numeri dei passi, prezzi, promessa. Serif robusto di stile Clarendon: dà il carattere solido e caldo da club. Variabile 400–900; usare solo 600 (e al massimo 700 per i numeri grandi).
+- **Public Sans**, 400 e 600, per tutto il resto. Numeri tabulari (`.num`) nei prezzi e negli orari.
+- Scelta del 7 dicembre 2026. Fraunces, Inter, Poppins e Caveat Brush sono **ritirati**: i file restano in `assets/fonts` ma il sito non li carica.
 
 Scala (desktop, i clamp scendono da soli su telefono):
 
 | Stile | Font | Dimensione | Interlinea |
 | --- | --- | --- | --- |
-| display (h1) | Fraunces 600 | 44→84px | 1,05 |
-| section (h2) | Fraunces 600 | 32→56px | 1,05 |
-| title (h3) | Fraunces 600 | 20→26px | 1,2 |
-| lead | Inter 400 | 18→22px | 1,45 |
-| body | Inter 400 | 16px | 1,55 |
-| small / note | Inter 400 | 14px | 1,5 |
+| display (h1) | Besley 600 | 44→84px | 1,05 |
+| section (h2) | Besley 600 | 32→56px | 1,05 |
+| title (h3) | Besley 600 | 20→26px | 1,2 |
+| lead | Public Sans 400 | 18→22px | 1,45 |
+| body | Public Sans 400 | 16px | 1,55 |
+| small / note | Public Sans 400 | 14px | 1,5 |
 
 Regole:
 - Tracking dei titoli −0,02em; testo a 0. Mai testo tutto maiuscolo spaziato (le "eyebrow" urlate).
@@ -121,12 +121,12 @@ Sequenza della home, da tenere come riferimento per le pagine lunghe: hero Ledge
 
 ## 6. Componenti
 
-- **Bottone primario:** pillola verde, alto 48px, testo Inter 600. Uno per vista. Sul campo scuro diventa `accent-bright` con testo `ground`.
+- **Bottone primario:** pillola verde, alto 48px, testo Public Sans 600. Uno per vista. Sul campo scuro diventa `accent-bright` con testo `ground`.
 - **Bottone secondario:** stessa pillola, solo filetto. WhatsApp è sempre secondario.
-- **Riga-link:** frase in Fraunces 25px + freccia verde 24px che al passaggio si sposta di 6px.
-- **Passi del metodo:** numero grande in Fraunces `accent-bright`, titolo, una riga di spiegazione, filetti tra i passi.
-- **FAQ:** `details` con filetti, domanda in Fraunces, segno + / − verde a destra.
-- **Promessa della hero:** filetto verde chiaro sopra, frase breve in Fraunces, una riga di spiegazione.
+- **Riga-link:** frase in Besley 25px + freccia verde 24px che al passaggio si sposta di 6px.
+- **Passi del metodo:** numero grande in Besley `accent-bright`, titolo, una riga di spiegazione, filetti tra i passi.
+- **FAQ:** `details` con filetti, domanda in Besley, segno + / − verde a destra.
+- **Promessa della hero:** filetto verde chiaro sopra, frase breve in Besley, una riga di spiegazione.
 - **Link nel testo:** sottolineati, spessore 1–2px, scostamento 0,16–0,3em, colore `accent-text`.
 
 Movimento: fermo. Nessuna animazione di ingresso, nessuno scorrimento parallasse. Al passaggio cambia il colore e la freccia si sposta di 6px, in 220ms. Con "riduci movimento" tutto è istantaneo.
@@ -152,7 +152,7 @@ Visivi:
 9. Contatori inventati ("500+ cani felici", "98% di successo") e testimonianze senza nome.
 10. Illustrazioni o foto generate, stock di cani da catalogo, mockup di telefoni.
 11. Animazioni di ingresso su ogni blocco, cursori personalizzati, effetti al passaggio vistosi.
-12. Una sola famiglia sans (solo Inter) per tutto: piatto e anonimo.
+12. Una sola famiglia sans per tutto (Inter, Poppins, DM Sans ovunque): piatto e anonimo.
 
 Nei testi:
 1. Triadi automatiche ("semplice, veloce ed efficace"), "non solo X, ma anche Y".
@@ -176,7 +176,7 @@ Cosa porta il sito da curato a premium, senza cambiarne il carattere:
 2. **Una frase per sezione.** Ogni sezione dice una cosa sola, con un titolo che si capisce senza leggere il resto.
 3. **Meno sezioni.** Le pagine interne stanno meglio con quattro o cinque blocchi forti che con nove deboli.
 4. **Microtipografia corretta** in tutto il sito (sezione 3): virgolette, apostrofi, spazi unificatori.
-5. **Numeri dei passi e prezzi in Fraunces** grandi, come in home: danno un ritmo da rivista.
+5. **Numeri dei passi e prezzi in Besley** grandi, come in home: danno un ritmo da rivista.
 6. **Didascalie a tutte le foto.** Raccontano il luogo e il cane, e fanno sentire la realtà del lavoro.
 7. **Dettagli di stato:** focus visibile ovunque, campi modulo con bordo leggibile, messaggi di errore in italiano semplice.
 
@@ -186,7 +186,7 @@ Cosa porta il sito da curato a premium, senza cambiarne il carattere:
 - [ ] Un solo bottone primario per schermata, e porta all'incontro conoscitivo?
 - [ ] Solo i colori di questa pagina, verde sotto il 10%?
 - [ ] Tutti i testi passano i contrasti della tabella?
-- [ ] Solo Fraunces e Inter, titoli a 600?
+- [ ] Solo Besley e Public Sans, titoli a 600?
 - [ ] Nessuna voce della lista "Da NON fare"?
 - [ ] Foto vere, con didascalia?
 - [ ] Virgolette e apostrofi tipografici, prezzi con spazio unificatore?
