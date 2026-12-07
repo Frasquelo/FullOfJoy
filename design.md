@@ -39,5 +39,8 @@ The spacing scale, the type scale, the easings and the durations are the scaffol
 - One conversion path: the incontro conoscitivo (contact form or WhatsApp). No link to the booking app on this version.
 - No invented figure, quote or logo. The Google reviews are linked, never copied.
 
+## Guida di stile
+La guida completa (palette con contrasti verificati, tipografia, layout, foto, testi, cose da non fare) è in `.claude/skills/fullofjoy-design/guida-stile.md`. Claude Code la carica da solo come skill `fullofjoy-design` quando lavora su questo repo.
+
 ## Exports
 `css/tokens.css` in this project. Tailwind, DTCG or shadcn blocks are added here on request, per `export-formats.md`.
