@@ -5,7 +5,7 @@ The locked system. Every Hallmark run reads this first and pages share it. Chang
 ## System
 - Genre: editorial
 - Shape of the first page: Ledge hero (dark field, the six dogs along the foot), then Rows, Grid, Steps, Split, FAQ rows, a closing statement footer
-- Theme: brand (the FullOfJoy green, Fraunces display, Inter body; Poppins and Caveat Brush retired)
+- Theme: brand (the FullOfJoy green, Besley display, Public Sans body; Fraunces, Inter, Poppins and Caveat Brush retired)
 - Axes: light/roman-serif/chromatic-green · posture: Ledge
 
 ## Pagine interne
@@ -20,7 +20,7 @@ Le pagine interne caricano `style.css` (i loro componenti), poi `site.css` (head
   --color-accent: oklch(53.3% 0.109 156);  --color-accent-ink: oklch(98% 0.008 100);  --color-focus: oklch(53% 0.14 156);
   --color-ground / --color-ground-2 / --color-on-ground / --color-on-ground-muted / --color-accent-bright: the dark bands and the footer
   --color-field: the one full green band (the bite work, "senza coercizione")
-  --font-display: "Fraunces", Georgia, serif;  --font-body: "Inter", system-ui, sans-serif;  --display-weight: 600;
+  --font-display: "Besley", Georgia, serif;  --font-body: "Public Sans", system-ui, sans-serif;  --display-weight: 600;
   --radius-card: 4px;  --radius-pill: 999px;  --rule-hair: 1px;  --shadow-card: none;
 }
 ```
