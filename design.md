@@ -8,6 +8,9 @@ The locked system. Every Hallmark run reads this first and pages share it. Chang
 - Theme: brand (the FullOfJoy green, Fraunces display, Inter body; Poppins and Caveat Brush retired)
 - Axes: light/roman-serif/chromatic-green · posture: Ledge
 
+## Pagine interne
+Le pagine interne caricano `style.css` (i loro componenti), poi `site.css` (header, footer e bottoni della home) e infine `inner.css`, che riporta i componenti ai token: niente segni a mano, polaroid storte, ombre o font Poppins/Caveat. Header e footer sono gli stessi della home, senza la frase di chiusura.
+
 ## Tokens
 `css/tokens.css` is the source of truth. The roles:
 ```css
