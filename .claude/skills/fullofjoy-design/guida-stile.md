@@ -48,7 +48,8 @@ Calcolati dai valori OKLCH di `css/tokens.css`. AA chiede 4,5:1 per il testo nor
 | muted | paper | 6,3 | AA |
 | muted | paper-3 | 5,1 | AA |
 | accent (link verdi) | paper | 4,59 | AA, al limite |
-| accent | paper-2 | **4,23** | **Non passa** per testo piccolo |
+| accent | paper-2 | **4,23** | **Non passa** per testo piccolo: usare accent-text |
+| accent-text | paper-2 | 5,3 | AA |
 | accent-ink su bottone accent | | 4,67 | AA |
 | focus | paper | 4,52 | AA |
 | on-ground | ground | 16,2 | AAA |
@@ -56,12 +57,12 @@ Calcolati dai valori OKLCH di `css/tokens.css`. AA chiede 4,5:1 per il testo nor
 | accent-bright | ground | 13,0 | AAA |
 | on-ground | field | 6,4 | AA |
 | accent-bright | field | 5,2 | AA |
-| on-ground-muted | field | **3,7** | **Non passa** per testo piccolo |
+| on-ground-muted | field | **3,7** | **Non passa** per testo piccolo: usare on-ground |
 | error | paper | 5,6 | AA |
 
-Due correzioni proposte (non ancora applicate al sito):
-1. **`color-accent-text` = oklch(48% 0.105 156), #1a6f44.** Per link verdi, eyebrow e testo verde piccolo su qualsiasi carta: 5,8 su paper, 5,3 su paper-2, 4,7 su paper-3. Oggi le classi `.eyebrow`, `.prose a`, `.callout a` usano `color-accent`, che sulle sezioni alternate scende a 4,23.
-2. **`color-on-field-muted` = oklch(86% 0.02 150), #c8d5ca.** Per la nota piccola nella banda verde (`.firma__note` in home, oggi a 3,7:1): sale a 4,9:1.
+Regole applicate il 7 dicembre 2026:
+1. **`color-accent-text` = oklch(48% 0.105 156), #1a6f44**, in `css/tokens.css`. Per link verdi, eyebrow e testo verde piccolo su qualsiasi carta: 5,8 su paper, 5,3 su paper-2, 4,7 su paper-3. `color-accent` resta per bottoni, frecce e dettagli grandi.
+2. Nella banda verde il testo piccolo usa `color-on-ground` (6,4:1), mai `color-on-ground-muted`. `.firma__note` in home lo fa già.
 
 Il filetto `color-rule` (1,5:1) è decorativo: non può essere l'unico bordo di un campo modulo o di un bottone. Campi e bottoni secondari usano `color-ink-2` o `color-muted` come bordo.
 
@@ -161,13 +162,9 @@ Nei testi:
 4. Trattini lunghi ovunque e due punti drammatici ("Il risultato? Un cane felice.").
 5. Titoli che non dicono niente ("Benvenuti in FullOfJoy", "La nostra filosofia").
 
-### Da rivedere nel sito attuale
+### Sistemato il 7 dicembre 2026
 
-Elementi ereditati dal vecchio stile che toccano questi divieti. Nessuno è stato cambiato: sono da decidere.
-- `.callout` nelle pagine interne usa il bordo verde a sinistra (punto 4): meglio un filetto sopra e sotto, o il solo fondo `paper-2`.
-- `.svc-item__icon` e `.principle i.ph` mettono icone in quadrati colorati (punto 2) in due pagine.
-- `.eyebrow` sopra i titoli delle pagine interne: va bene se rara e in minuscolo, come ora; da non moltiplicare.
-- I due contrasti che non passano (sezione 2).
+Dopo l'assessment le pagine interne sono state riportate a queste regole: niente callout con barra a sinistra (fondo `paper-2` e filetti sopra e sotto), niente card con icona (righe con filetto sopra), eyebrow solo in cima alla pagina, intestazioni di sezione con titolo a sinistra e testo a destra, contrasti AA ovunque, grassetto a 600, apostrofi e virgolette tipografici, prezzi con spazio unificatore, trattini brevi al posto dei lunghi. Le regole stanno in fondo a `css/inner.css`.
 
 ## 9. Il livello "super"
 
@@ -195,4 +192,4 @@ Cosa porta il sito da curato a premium, senza cambiarne il carattere:
 
 ## Fonti
 
-`css/tokens.css` resta la fonte di verità dei valori; `design.md` nel repo riassume il sistema. Le due proposte di colore (`color-accent-text`, `color-on-field-muted`) sono in questa guida ma non ancora nel CSS.
+`css/tokens.css` resta la fonte di verità dei valori; `design.md` nel repo riassume il sistema. `color-accent-text` è nel CSS dal 7 dicembre 2026.
