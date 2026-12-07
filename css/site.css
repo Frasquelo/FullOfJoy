@@ -1,12 +1,12 @@
 /* Hallmark · shape: Ledge hero, Rows, Grid, Steps, Split · genre: editorial · theme: brand · redesign: full
- * paper: oklch(97.4% 0.011 100) · accent: oklch(53.3% 0.109 156) · display: Fraunces · body: Inter · hero: Ledge · nav: edge-aligned · footer: statement · signature: the six dogs running out of the dark, lit once on the first screen
+ * paper: oklch(97.4% 0.011 100) · accent: oklch(53.3% 0.109 156) · display: Besley · body: Public Sans · hero: Ledge · nav: edge-aligned · footer: statement · signature: the six dogs running out of the dark, lit once on the first screen
  * axes: light/roman-serif/chromatic-green · posture: Ledge · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, one site so no log to differ from; the dark Ledge hero and the green morso field carry the variety, and every other section changes composition */
 @import url("./tokens.css");
 @import url("./base.css");
 
-@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../assets/fonts/fraunces-variable-latin.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../assets/fonts/inter-variable-latin.woff2") format("woff2"); }
+@font-face { font-family: "Besley"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("../assets/fonts/besley-variable-latin.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../assets/fonts/public-sans-variable-latin.woff2") format("woff2"); }
 @font-face { font-family: "Phosphor"; src: url("../assets/fonts/phosphor-subset.woff2") format("woff2"); font-weight: normal; font-style: normal; font-display: block; }
 
 :root { --header-h: 80px; --font-icons: "Phosphor"; }
