@@ -9,7 +9,10 @@ index.html, metodo.html, chi-siamo.html, contatti.html, prezzi.html,
 galleria.html, la-storia-di-joy.html, metodo-approfondimento.html,
 stage-morso-nord-italia.html, privacy.html, 404.html   pagine principali
 servizi/            16 pagine, una per servizio (più l'indice)
-css/style.css       tutto il design (colori, font, componenti)
+css/tokens.css      colori, font, spazi: la fonte unica del design (vedi design.md)
+css/site.css        sistema della home: header, footer, bottoni, sezioni
+css/inner.css       pagine interne: riporta i componenti di style.css ai token
+css/style.css       componenti delle pagine interne (e del blog, che usa solo questo)
 js/                 main.js (menu, form, mappa al click), consent.js (cookie e GA4), tracking.js (eventi)
 img/, assets/       immagini (WebP + JPG di riserva) e font in locale
 _redirects          301 dai vecchi URL WordPress e blocchi (formato Netlify)
