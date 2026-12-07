@@ -14,7 +14,7 @@ Prima di toccare HTML, CSS o testi del sito leggi `guida-stile.md` in questa car
 3. **Un solo percorso:** incontro conoscitivo (modulo o WhatsApp). Un bottone primario per schermata. Niente link all'app di prenotazione.
 4. **Palette:** carta `color-paper`, inchiostro `color-ink`, verde `color-accent` sotto il 10% della pagina, una sola banda `color-field` per pagina. Mai #fff, #000, gradienti o colori nuovi.
 5. **Contrasti AA:** testo normale 4,5:1. Su `color-paper-2` il verde testo usa `color-accent-text` (proposto: oklch(48% 0.105 156)), non `color-accent` (4,23). Sulla banda verde il testo piccolo usa `color-on-ground` o `color-on-field-muted` (proposto: oklch(86% 0.02 150)), mai `color-on-ground-muted` (3,7). Se aggiungi un colore, calcola il rapporto prima.
-6. **Font:** Fraunces 600 per titoli, righe-link, FAQ, numeri; Inter 400/600 per il resto. Poppins e Caveat Brush ritirati.
+6. **Font:** Besley 600 per titoli, righe-link, FAQ, numeri e prezzi; Public Sans 400/600 per il resto. Fraunces, Inter, Poppins e Caveat Brush ritirati.
 7. **Layout:** griglia 12 colonne, composizioni asimmetriche (4–5 + 6–7 colonne), 120px tra sezioni, filetti da 1px invece di card, raggio 4px, nessuna ombra. Ogni sezione cambia composizione.
 8. **Foto vere** di FullOfJoy, cornici 4px, rapporti 4:5, 4:3, 2:3, didascalia breve. Mai stock o immagini generate.
 9. **Movimento fermo:** niente animazioni di ingresso; al passaggio cambia colore e la freccia si sposta di 6px.
