@@ -17,7 +17,7 @@ Le pagine interne caricano `style.css` (i loro componenti), poi `site.css` (head
 :root {
   --color-paper: oklch(97.4% 0.011 100);  --color-paper-2: oklch(94.6% 0.016 120);  --color-paper-3: oklch(90.5% 0.02 135);
   --color-ink: oklch(26% 0.024 165);  --color-ink-2: oklch(38% 0.022 165);  --color-muted: oklch(47% 0.02 165);  --color-rule: oklch(85% 0.018 135);
-  --color-accent: oklch(53.3% 0.109 156);  --color-accent-ink: oklch(98% 0.008 100);  --color-focus: oklch(53% 0.14 156);
+  --color-accent: oklch(53.3% 0.109 156);  --color-accent-text: oklch(48% 0.105 156);  --color-accent-ink: oklch(98% 0.008 100);  --color-focus: oklch(53% 0.14 156);
   --color-ground / --color-ground-2 / --color-on-ground / --color-on-ground-muted / --color-accent-bright: the dark bands and the footer
   --color-field: the one full green band (the bite work, "senza coercizione")
   --font-display: "Besley", Georgia, serif;  --font-body: "Public Sans", system-ui, sans-serif;  --display-weight: 600;

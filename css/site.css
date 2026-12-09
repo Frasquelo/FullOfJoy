@@ -2,7 +2,7 @@
  * paper: oklch(97.4% 0.011 100) · accent: oklch(53.3% 0.109 156) · display: Besley · body: Public Sans · hero: Ledge · nav: edge-aligned · footer: statement · signature: the six dogs running out of the dark, lit once on the first screen
  * axes: light/roman-serif/chromatic-green · posture: Ledge · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, one site so no log to differ from; the dark Ledge hero and the green morso field carry the variety, and every other section changes composition */
-@import url("./tokens.css");
+@import url("./tokens.css?v=2");
 @import url("./base.css");
 
 @font-face { font-family: "Besley"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("../assets/fonts/besley-variable-latin.woff2") format("woff2"); }
@@ -40,7 +40,7 @@ body.menu-open { overflow: hidden; }
 .brand-logo { width: auto; height: 48px; }
 .nav-links { display: flex; align-items: center; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
 .nav-links li { margin: 0; }
-.nav-links a:not(.btn) { display: inline-block; padding: var(--space-xs) 0; font-size: var(--text-md); font-weight: 500; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.nav-links a:not(.btn) { display: inline-block; padding: var(--space-xs) 0; font-size: var(--text-md); font-weight: 400; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
 .nav-links a:not(.btn):hover { border-bottom-color: var(--color-rule); }
 .nav-links a[aria-current="page"] { border-bottom-color: var(--color-accent); }
 .nav-home { display: none; }
@@ -233,3 +233,7 @@ figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(
   .btn-row .btn { flex: 1 1 100%; }
   .hero__dogs { height: 200px; }
 }
+
+/* Assessment 7 dic 2026: un solo peso per il grassetto, titoli sempre a 600 */
+strong, b { font-weight: 600; }
+.method__close, .footer-sign { font-weight: var(--display-weight); }
