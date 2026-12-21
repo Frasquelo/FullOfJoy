@@ -212,6 +212,16 @@ figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(
 .cookie-banner .btn { min-height: 44px; padding: 0 var(--space-md); background: transparent; color: var(--color-on-ground); border-color: var(--color-on-ground-muted); }
 .cookie-banner .btn:hover { background: var(--color-on-ground); color: var(--color-ground); border-color: var(--color-on-ground); }
 .cookie-banner :focus-visible { outline-color: var(--color-accent-bright); }
+/* Telefono: fascia bassa e corta, così alla prima visita restano visibili bottoni e promessa della hero. */
+@media (max-width: 680px) {
+  .cookie-banner { left: var(--space-xs); right: var(--space-xs); bottom: var(--space-xs); }
+  .cookie-banner__box { max-width: none; padding: var(--space-sm) var(--space-md); }
+  .cookie-banner__hand { display: none; }
+  .cookie-banner__title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .cookie-banner__text { margin-bottom: var(--space-sm); font-size: var(--text-xs); line-height: 1.4; }
+  .cookie-banner__actions { flex-wrap: nowrap; }
+  .cookie-banner .btn { flex: 1 1 0; justify-content: center; }
+}
 
 /* ---------- Schermi stretti ---------- */
 @media (max-width: 64rem) {
