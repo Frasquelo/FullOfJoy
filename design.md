@@ -33,6 +33,25 @@ The spacing scale, the type scale, the easings and the durations are the scaffol
 ## Motion
 - Character: still. No entrance animation; hover moves colour and an arrow by 6px; under reduced motion everything ends at once.
 
+## Telefono
+- Si controlla a 375px e a 1440px. Sotto i 680px tutto va su una colonna; i bottoni di una riga si impilano a tutta larghezza.
+- Nessuno scorrimento orizzontale. Aree da toccare alte almeno 44px, tranne i link dentro il testo.
+- Prima schermata della home su telefono: titolo, bottone primario, WhatsApp e promessa «Zero coercizione» restano leggibili anche con il banner cookie aperto.
+- Banner cookie (`js/consent.js`, stile in `site.css`): riquadro in basso a sinistra su desktop (max 440px); sotto i 680px una fascia bassa con solo il testo breve e i due bottoni affiancati, alti 44px. Il titolo resta per i lettori di schermo.
+
+## Hero con foto (pagine interne)
+- `.page-hero--photo` con la foto in `style="background-image"`: la foto riempie sempre la fascia (`cover`, punto di interesse sul terzo superiore, mai ripetuta) sopra `color-ground`.
+- Sopra la foto il velo scuro di `inner.css`: è l'unica sfumatura ammessa nel sito e serve solo a far leggere il testo.
+- Testo sulla foto: titolo e lead in `color-on-ground`, riga sopra il titolo in `color-accent-bright`, briciole in `color-on-ground-muted`. Mai `color-accent-text` su una foto.
+- `.page-hero` usa la scorciatoia `background`: ogni regola nuova sulla hero con foto va riprovata in pagina, perché la scorciatoia azzera dimensione e ripetizione.
+
+## Moduli e stati
+- Campi: fondo `color-paper`, bordo 1px `color-muted` (6,3:1), raggio 4px. Il filetto `color-rule` non è mai il bordo di un campo.
+- Etichetta sempre visibile sopra il campo, in Public Sans; l'asterisco segna i campi obbligatori e lo dice la riga sotto il titolo.
+- Focus: anello visibile `color-focus` su ogni controllo (`accent-bright` sulle bande scure). Mai `outline: none` senza un sostituto.
+- Esito dell'invio: una riga `.form-status` sotto il bottone, in italiano semplice (inviato, oppure cosa è andato storto e come riprovare). Mai solo il colore. I campi obbligatori usano oggi i messaggi del browser.
+- Passaggio del mouse: cambia il colore, niente spostamenti né ombre (vedi Motion).
+
 ## Rules of the house
 - Brand: the logo SVGs in `img/` and the green stay; the photographs are the owner's.
 - "Zero coercizione" has the loudest place on the page (hero headline and promise, the full green band); ENCI and FISC are small and subordinate (the quals list in Silvia's section).
