@@ -87,7 +87,8 @@ figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(
 .hero__promise strong { display: block; font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-xl); line-height: 1.15; color: var(--color-accent-bright); }
 .hero__promise span { display: block; margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-on-ground-muted); }
 .hero__stage { margin-top: auto; padding-top: var(--space-lg); line-height: 0; }
-.hero__dogs { width: 100%; height: clamp(220px, 32svh, 360px); object-fit: cover; object-position: 50% 30%; mix-blend-mode: lighten; }
+/* La foto dei sei cani si vede sempre intera (rapporto 3:1): nessun ritaglio, a nessuna larghezza. */
+.hero__dogs { display: block; width: 100%; height: auto; mix-blend-mode: lighten; }
 
 /* ---------- Situazioni: righe con filetti ---------- */
 .rows__head .lead { margin-top: var(--space-lg); }
@@ -231,7 +232,6 @@ figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(
   .paths { grid-template-columns: minmax(0, 1fr); }
   .footer-col--a, .footer-col--b { grid-column: 1 / -1; }
   .btn-row .btn { flex: 1 1 100%; }
-  .hero__dogs { height: 200px; }
 }
 
 /* Assessment 7 dic 2026: un solo peso per il grassetto, titoli sempre a 600 */
