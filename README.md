@@ -20,10 +20,8 @@ _headers            header di sicurezza e cache (formato Netlify)
 tools/              strumenti per il lancio (vedi sotto)
 stile.html          guida di stile interna, non pubblica e non indicizzata
 _foto-review/       pagine interne di selezione foto: non pubbliche
-_src/ + build.js    vecchio sistema a modelli: NON è usato dalle pagine attuali
+_src/infografica/   sorgente dell'infografica dei metodi (img/infografica-metodi)
 ```
-
-**Attenzione a `build.js`:** le pagine sono scritte a mano. Lanciare `node build.js` genera pagine di esempio (oggi `nuova-pagina.html`) con un'intestazione diversa da quella attuale. Non usarlo finché non si decide di migrare tutte le pagine ai modelli.
 
 Dopo ogni modifica al CSS o al JavaScript aumenta il numero `?v=NN` nel link, in tutte le pagine, così i browser non tengono la versione vecchia (si fa con un `sed`, come negli ultimi commit).
 
